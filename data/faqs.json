@@ -1,0 +1,27 @@
+[
+  {
+    "id": "faq-1",
+    "question": "Who can apply for a VikaasGarh Roundtable?",
+    "answer": "Students, founders, professionals, and innovators with a project, idea, or initiative they want to present for feedback can apply."
+  },
+  {
+    "id": "faq-2",
+    "question": "Is there a fee to participate?",
+    "answer": "Participation is currently free. Any future fee updates will be shown on the roundtable card before you apply."
+  },
+  {
+    "id": "faq-3",
+    "question": "What happens during a roundtable session?",
+    "answer": "You present your work, receive structured feedback from panelists, and leave with practical next steps for your idea or startup."
+  },
+  {
+    "id": "faq-4",
+    "question": "Can I join online roundtables remotely?",
+    "answer": "Yes. Online roundtables are hosted on the listed platform and joining details are shared after your application is reviewed."
+  },
+  {
+    "id": "faq-5",
+    "question": "How do I know if my application is accepted?",
+    "answer": "Our team reviews applications and contacts selected participants with the next steps for the upcoming roundtable slot."
+  }
+]

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Roundtables | VikaasGarh</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://api.fontshare.com/v2/css?f[]=clash-display@700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="/css/roundtable.css">
+    <link rel="stylesheet" href="/css/partials.css">
+</head>
+<body class="roundtable-page">
+    <div id="header"></div>
+
+    <main class="roundtable-main">
+        <section class="roundtable-light-flow">
+            <div class="roundtable-container">
+                <header class="roundtable-section-header">
+                    <span class="roundtable-section-badge">Roundtables</span>
+                    <h1 class="roundtable-section-title">All Roundtables</h1>
+                    <p class="roundtable-section-description">
+                        Browse upcoming and past VikaasGarh Roundtable sessions.
+                    </p>
+                </header>
+
+                <div class="roundtable-filter-tabs" role="tablist" aria-label="Roundtable filters">
+                    <button type="button" class="roundtable-filter-tab is-active" data-status="all">All</button>
+                    <button type="button" class="roundtable-filter-tab" data-status="upcoming">Upcoming</button>
+                    <button type="button" class="roundtable-filter-tab" data-status="past">Past</button>
+                </div>
+
+                <div id="roundtable-all-grid" class="roundtable-upcoming-grid" aria-live="polite"></div>
+            </div>
+        </section>
+    </main>
+    <script src="/js/site-config.js" defer></script>
+    <script src="/js/models.js" defer></script>
+    <script src="/js/vg-api.js" defer></script>
+    <script src="/js/partials.js" defer></script>
+    <script src="/js/all-roundtables.js" defer></script>
+</body>
+</html>

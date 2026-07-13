@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Log in | VikaasGarh Roundtable</title>
+    <meta name="description" content="Log in to apply for VikaasGarh Roundtable.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://api.fontshare.com/v2/css?f[]=clash-display@700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="/css/roundtable.css">
+    <link rel="stylesheet" href="/css/partials.css">
+</head>
+<body class="roundtable-page">
+    <div id="header"></div>
+
+    <main class="roundtable-main">
+        <section class="roundtable-application-page" aria-labelledby="login-heading">
+            <div class="roundtable-container">
+                <div class="roundtable-application-shell roundtable-auth-shell">
+                    <header class="roundtable-application-hero">
+                        <span class="roundtable-section-badge">Account</span>
+                        <h1 id="login-heading" class="roundtable-section-title">
+                            Log in
+                        </h1>
+                        <p class="roundtable-section-description">
+                            Sign in to submit your Roundtable application and track your next session.
+                        </p>
+                    </header>
+
+                    <div
+                        id="auth-notice"
+                        class="roundtable-application-notice"
+                        role="status"
+                        hidden
+                    ></div>
+
+                    <form id="auth-login-form" class="roundtable-application-card">
+                        <div class="roundtable-application-grid">
+                            <label class="roundtable-application-field roundtable-application-field-full">
+                                <span>Email Address</span>
+                                <input
+                                    type="email"
+                                    name="email"
+                                    required
+                                    autocomplete="email"
+                                    placeholder="you@example.com"
+                                >
+                            </label>
+
+                            <label class="roundtable-application-field roundtable-application-field-full">
+                                <span>Password</span>
+                                <input
+                                    type="password"
+                                    name="password"
+                                    required
+                                    autocomplete="current-password"
+                                    placeholder="Your password"
+                                >
+                            </label>
+                        </div>
+
+                        <div class="roundtable-application-actions">
+                            <button
+                                type="submit"
+                                class="hero-section-roundtable-button hero-section-roundtable-button-primary"
+                            >
+                                <span>Log in</span>
+                                <span class="hero-section-roundtable-button-arrow" aria-hidden="true">
+                                    <i class="fa-solid fa-arrow-right"></i>
+                                </span>
+                            </button>
+                        </div>
+                    </form>
+
+                    <p class="roundtable-auth-switch">
+                        Don&apos;t have an account?
+                        <a id="auth-register-link" href="/roundtable/register.html">Sign up</a>
+                    </p>
+                </div>
+            </div>
+        </section>
+    </main>
+    <script src="/js/site-config.js" defer></script>
+    <script src="/js/models.js" defer></script>
+    <script src="/js/vg-api.js" defer></script>
+    <script src="/js/partials.js" defer></script>
+    <script src="/js/auth-pages.js" defer></script>
+</body>
+</html>

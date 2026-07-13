@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apply | VikaasGarh Roundtable</title>
+    <meta name="description" content="Apply for a VikaasGarh Roundtable session. Log in required.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://api.fontshare.com/v2/css?f[]=clash-display@700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="/css/roundtable.css">
+    <link rel="stylesheet" href="/css/partials.css">
+</head>
+<body class="roundtable-page">
+    <div id="header"></div>
+
+    <main class="roundtable-main">
+        <section class="roundtable-application-page" aria-labelledby="application-heading">
+            <div class="roundtable-container">
+                <div class="roundtable-application-shell">
+                    <header class="roundtable-application-hero">
+                        <span class="roundtable-section-badge">Application</span>
+                        <h1 id="application-heading" class="roundtable-section-title">
+                            Apply for Roundtable
+                        </h1>
+                        <p class="roundtable-section-description">
+                            Share what you are building. Our team reviews applications and invites selected participants to the next session.
+                        </p>
+                        <p id="application-roundtable-chip" class="roundtable-application-chip" hidden></p>
+                    </header>
+
+                    <div
+                        id="application-auth-notice"
+                        class="roundtable-application-notice"
+                        role="status"
+                        hidden
+                    ></div>
+
+                    <div id="application-success" class="roundtable-application-success" hidden>
+                        <span class="roundtable-application-success-icon" aria-hidden="true">
+                            <i class="fa-solid fa-circle-check"></i>
+                        </span>
+                        <h2>Application submitted</h2>
+                        <p id="application-success-message">
+                            Thank you. Our team will review your application and contact you for the next available roundtable slot.
+                        </p>
+                        <a href="/roundtable/index.html" class="roundtable-application-secondary-link">
+                            Back to Roundtable
+                        </a>
+                    </div>
+
+                    <form id="roundtable-application-form" class="roundtable-application-card">
+                        <div class="roundtable-application-grid">
+                            <label class="roundtable-application-field">
+                                <span>Full Name</span>
+                                <input type="text" name="fullName" required autocomplete="name" placeholder="Your full name">
+                            </label>
+
+                            <label class="roundtable-application-field">
+                                <span>Email Address</span>
+                                <input type="email" name="email" required autocomplete="email" placeholder="you@example.com">
+                            </label>
+
+                            <label class="roundtable-application-field">
+                                <span>Phone Number</span>
+                                <input type="tel" name="phone" required autocomplete="tel" placeholder="+91">
+                            </label>
+
+                            <label class="roundtable-application-field">
+                                <span>Category</span>
+                                <select name="category" required>
+                                    <option value="">Select category</option>
+                                    <option value="Student">Student</option>
+                                    <option value="Startup Founder">Startup Founder</option>
+                                    <option value="Business Owner">Business Owner</option>
+                                    <option value="Professional">Professional</option>
+                                    <option value="Other">Other</option>
+                                </select>
+                            </label>
+
+                            <label class="roundtable-application-field roundtable-application-field-full">
+                                <span>Project / Idea / Initiative Title</span>
+                                <input type="text" name="projectTitle" required placeholder="What are you building?">
+                            </label>
+
+                            <label class="roundtable-application-field roundtable-application-field-full">
+                                <span>Brief Description</span>
+                                <textarea
+                                    name="description"
+                                    rows="6"
+                                    required
+                                    placeholder="Tell us about your current stage, goal, and what feedback you need."
+                                ></textarea>
+                            </label>
+                        </div>
+
+                        <div class="roundtable-application-actions">
+                            <button
+                                type="submit"
+                                class="hero-section-roundtable-button hero-section-roundtable-button-primary"
+                            >
+                                <span>Submit Application</span>
+                                <span class="hero-section-roundtable-button-arrow" aria-hidden="true">
+                                    <i class="fa-solid fa-arrow-right"></i>
+                                </span>
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+    <script src="/js/site-config.js" defer></script>
+    <script src="/js/models.js" defer></script>
+    <script src="/js/vg-api.js" defer></script>
+    <script src="/js/partials.js" defer></script>
+    <script src="/js/application-form.js" defer></script>
+</body>
+</html>
